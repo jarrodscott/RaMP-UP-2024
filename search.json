@@ -4,7 +4,7 @@
     "href": "index.html#motivation",
     "title": "Open Scholarship Workshop",
     "section": "Motivation",
-    "text": "Motivation\n More than 70% of researchers have tried and failed to reproduce another scientist’s experiments, and more than half have failed to reproduce their own experiments. Those are some of the telling figures that emerged from Nature’s survey of 1,576 researchers who took a brief online questionnaire on reproducibility in research.  (Baker 2016)1\nAs of today, this article has been cited at least 3386 times. To get the number of citations for this article I used the function cr_citation_count from the rcrossref package. The function takes a Digital Object Identifier (DOI) as the input and searches CrossRef OpenURL to return the number of citations."
+    "text": "Motivation\n More than 70% of researchers have tried and failed to reproduce another scientist’s experiments, and more than half have failed to reproduce their own experiments. Those are some of the telling figures that emerged from Nature’s survey of 1,576 researchers who took a brief online questionnaire on reproducibility in research.  (Baker 2016)1\nAs of today, this article has been cited at least 3572 times. To get the number of citations for this article I used the function cr_citation_count from the rcrossref package. The function takes a Digital Object Identifier (DOI) as the input and searches CrossRef OpenURL to return the number of citations."
   },
   {
     "objectID": "index.html#some-definitions",
